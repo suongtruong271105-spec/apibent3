@@ -1,0 +1,40 @@
+﻿@page
+@model FontendRazorPage.Pages.Features.Auth.Login.IndexModel
+
+<div class="login-container card shadow-sm p-4 mx-auto" style="max-width: 400px; margin-top: 80px;">
+    <div class="text-center mb-4">
+        <h2 class="text-primary">Đăng Nhập</h2>
+        <p class="text-muted">Chào mừng ní quay trở lại!</p>
+    </div>
+
+    <form method="post">
+        <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input asp-for="Input.Email" type="email" class="form-control" placeholder="name@example.com" required />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Mật khẩu</label>
+            <input asp-for="Input.Password" type="password" class="form-control" placeholder="••••••••" required />
+        </div>
+
+        <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="remember">
+            <label class="form-check-label" for="remember">Ghi nhớ đăng nhập</label>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100 py-2">Đăng nhập ngay</button>
+    </form>
+
+    <div class="text-center mt-3">
+        <p class="small">Chưa có tài khoản? <a asp-page="/Features/Auth/Register/Index">Đăng ký tại đây</a></p>
+    </div>
+
+    @if (!string.IsNullOrEmpty(Model.Message))
+    {
+        <div class="alert mt-3 @(Model.Message.Contains("thành công") ? "alert-success" : "alert-danger")">
+            @Model.Message
+        </div>
+    }
+
+ </div>

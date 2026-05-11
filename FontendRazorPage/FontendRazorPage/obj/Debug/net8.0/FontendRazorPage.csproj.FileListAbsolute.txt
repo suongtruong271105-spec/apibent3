@@ -1,0 +1,133 @@
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\appsettings.Development.json
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\appsettings.json
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.staticwebassets.runtime.json
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.staticwebassets.endpoints.json
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.exe
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.deps.json
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.runtimeconfig.json
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.dll
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.pdb
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.GeneratedMSBuildEditorConfig.editorconfig
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.AssemblyInfoInputs.cache
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.AssemblyInfo.cs
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.csproj.CoreCompileInputs.cache
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.MvcApplicationPartsAssemblyInfo.cache
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.RazorAssemblyInfo.cache
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.RazorAssemblyInfo.cs
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\scopedcss\bundle\FontendRazorPage.styles.css
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\scopedcss\projectbundle\FontendRazorPage.bundle.scp.css
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets.build.json
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets.development.json
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.dll
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\refint\FontendRazorPage.dll
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.pdb
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.genruntimeconfig.cache
+D:\MY STUDY\NETC#\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\ref\FontendRazorPage.dll
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\appsettings.Development.json
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\appsettings.json
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.staticwebassets.endpoints.json
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.staticwebassets.runtime.json
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.exe
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.deps.json
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.runtimeconfig.json
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.dll
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.pdb
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.GeneratedMSBuildEditorConfig.editorconfig
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.AssemblyInfoInputs.cache
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.AssemblyInfo.cs
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.csproj.CoreCompileInputs.cache
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.MvcApplicationPartsAssemblyInfo.cache
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.RazorAssemblyInfo.cache
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.RazorAssemblyInfo.cs
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\scopedcss\bundle\FontendRazorPage.styles.css
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\scopedcss\projectbundle\FontendRazorPage.bundle.scp.css
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets.build.json
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets.development.json
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.dll
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\refint\FontendRazorPage.dll
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.pdb
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.genruntimeconfig.cache
+D:\MY STUDY\Cong_Nghe_NET\FullStack_ProjectEnglish\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\ref\FontendRazorPage.dll
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\appsettings.Development.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\appsettings.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.staticwebassets.endpoints.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.staticwebassets.runtime.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.exe
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.deps.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.runtimeconfig.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.dll
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.pdb
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.GeneratedMSBuildEditorConfig.editorconfig
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.AssemblyInfoInputs.cache
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.AssemblyInfo.cs
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.csproj.CoreCompileInputs.cache
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.MvcApplicationPartsAssemblyInfo.cache
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.RazorAssemblyInfo.cache
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.RazorAssemblyInfo.cs
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\scopedcss\bundle\FontendRazorPage.styles.css
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\scopedcss\projectbundle\FontendRazorPage.bundle.scp.css
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets.build.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets.development.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.dll
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\refint\FontendRazorPage.dll
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.pdb
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.genruntimeconfig.cache
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\ref\FontendRazorPage.dll
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\appsettings.json
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.staticwebassets.runtime.json
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.staticwebassets.endpoints.json
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.exe
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.deps.json
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.runtimeconfig.json
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.dll
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\bin\Debug\net8.0\FontendRazorPage.pdb
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.AssemblyInfoInputs.cache
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.AssemblyInfo.cs
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.RazorAssemblyInfo.cache
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.RazorAssemblyInfo.cs
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\scopedcss\bundle\FontendRazorPage.styles.css
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\scopedcss\projectbundle\FontendRazorPage.bundle.scp.css
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets\msbuild.FontendRazorPage.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets\msbuild.FontendRazorPage.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets\msbuild.build.FontendRazorPage.props
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.FontendRazorPage.props
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.FontendRazorPage.props
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.dll
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\refint\FontendRazorPage.dll
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.pdb
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\FontendRazorPage.genruntimeconfig.cache
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\FontendRazorPage\FontendRazorPage\obj\Debug\net8.0\ref\FontendRazorPage.dll

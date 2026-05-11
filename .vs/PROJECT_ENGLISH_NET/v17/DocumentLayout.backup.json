@@ -1,0 +1,326 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A71AF54-DC93-E2F1-2388-ECA4D6C805A7}|FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj|c:\\users\\admin\\downloads\\project_english_net\\project_english_net\\fontendrazorpage\\fontendrazorpage\\pages\\features\\dictionary\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A71AF54-DC93-E2F1-2388-ECA4D6C805A7}|FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\fontendrazorpage\\pages\\features\\dictionary\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A71AF54-DC93-E2F1-2388-ECA4D6C805A7}|FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj|c:\\users\\admin\\downloads\\project_english_net\\project_english_net\\fontendrazorpage\\fontendrazorpage\\pages\\features\\dictionary\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A71AF54-DC93-E2F1-2388-ECA4D6C805A7}|FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\fontendrazorpage\\pages\\features\\dictionary\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A71AF54-DC93-E2F1-2388-ECA4D6C805A7}|FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj|c:\\users\\admin\\downloads\\project_english_net\\project_english_net\\fontendrazorpage\\fontendrazorpage\\core\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A71AF54-DC93-E2F1-2388-ECA4D6C805A7}|FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\fontendrazorpage\\core\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A71AF54-DC93-E2F1-2388-ECA4D6C805A7}|FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj|c:\\users\\admin\\downloads\\project_english_net\\project_english_net\\fontendrazorpage\\fontendrazorpage\\pages\\features\\auth\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A71AF54-DC93-E2F1-2388-ECA4D6C805A7}|FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\fontendrazorpage\\pages\\features\\auth\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A71AF54-DC93-E2F1-2388-ECA4D6C805A7}|FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj|c:\\users\\admin\\downloads\\project_english_net\\project_english_net\\fontendrazorpage\\fontendrazorpage\\pages\\features\\auth\\login\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A71AF54-DC93-E2F1-2388-ECA4D6C805A7}|FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\fontendrazorpage\\pages\\features\\auth\\login\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A71AF54-DC93-E2F1-2388-ECA4D6C805A7}|FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj|c:\\users\\admin\\downloads\\project_english_net\\project_english_net\\fontendrazorpage\\fontendrazorpage\\pages\\features\\auth\\register\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A71AF54-DC93-E2F1-2388-ECA4D6C805A7}|FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\fontendrazorpage\\pages\\features\\auth\\register\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC73ED09-5091-661E-3D02-1480849A9119}|BackEndAPI\\BackEndAPI\\BackEndAPI.csproj|c:\\users\\admin\\downloads\\project_english_net\\project_english_net\\backendapi\\backendapi\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC73ED09-5091-661E-3D02-1480849A9119}|BackEndAPI\\BackEndAPI\\BackEndAPI.csproj|solutionrelative:backendapi\\backendapi\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC73ED09-5091-661E-3D02-1480849A9119}|BackEndAPI\\BackEndAPI\\BackEndAPI.csproj|c:\\users\\admin\\downloads\\project_english_net\\project_english_net\\backendapi\\backendapi\\services\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC73ED09-5091-661E-3D02-1480849A9119}|BackEndAPI\\BackEndAPI\\BackEndAPI.csproj|solutionrelative:backendapi\\backendapi\\services\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC73ED09-5091-661E-3D02-1480849A9119}|BackEndAPI\\BackEndAPI\\BackEndAPI.csproj|c:\\users\\admin\\downloads\\project_english_net\\project_english_net\\backendapi\\backendapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC73ED09-5091-661E-3D02-1480849A9119}|BackEndAPI\\BackEndAPI\\BackEndAPI.csproj|solutionrelative:backendapi\\backendapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A71AF54-DC93-E2F1-2388-ECA4D6C805A7}|FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj|c:\\users\\admin\\downloads\\project_english_net\\project_english_net\\fontendrazorpage\\fontendrazorpage\\pages\\features\\auth\\register\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A71AF54-DC93-E2F1-2388-ECA4D6C805A7}|FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\fontendrazorpage\\pages\\features\\auth\\register\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC73ED09-5091-661E-3D02-1480849A9119}|BackEndAPI\\BackEndAPI\\BackEndAPI.csproj|c:\\users\\admin\\downloads\\project_english_net\\project_english_net\\backendapi\\backendapi\\services\\dictionaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC73ED09-5091-661E-3D02-1480849A9119}|BackEndAPI\\BackEndAPI\\BackEndAPI.csproj|solutionrelative:backendapi\\backendapi\\services\\dictionaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC73ED09-5091-661E-3D02-1480849A9119}|BackEndAPI\\BackEndAPI\\BackEndAPI.csproj|c:\\users\\admin\\downloads\\project_english_net\\project_english_net\\backendapi\\backendapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FC73ED09-5091-661E-3D02-1480849A9119}|BackEndAPI\\BackEndAPI\\BackEndAPI.csproj|solutionrelative:backendapi\\backendapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A71AF54-DC93-E2F1-2388-ECA4D6C805A7}|FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj|c:\\users\\admin\\downloads\\project_english_net\\project_english_net\\fontendrazorpage\\fontendrazorpage\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2A71AF54-DC93-E2F1-2388-ECA4D6C805A7}|FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\fontendrazorpage\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC73ED09-5091-661E-3D02-1480849A9119}|BackEndAPI\\BackEndAPI\\BackEndAPI.csproj|c:\\users\\admin\\downloads\\project_english_net\\project_english_net\\backendapi\\backendapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FC73ED09-5091-661E-3D02-1480849A9119}|BackEndAPI\\BackEndAPI\\BackEndAPI.csproj|solutionrelative:backendapi\\backendapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A71AF54-DC93-E2F1-2388-ECA4D6C805A7}|FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj|c:\\users\\admin\\downloads\\project_english_net\\project_english_net\\fontendrazorpage\\fontendrazorpage\\models\\authviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A71AF54-DC93-E2F1-2388-ECA4D6C805A7}|FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\fontendrazorpage\\models\\authviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A71AF54-DC93-E2F1-2388-ECA4D6C805A7}|FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj|c:\\users\\admin\\downloads\\project_english_net\\project_english_net\\fontendrazorpage\\fontendrazorpage\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A71AF54-DC93-E2F1-2388-ECA4D6C805A7}|FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\fontendrazorpage\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC73ED09-5091-661E-3D02-1480849A9119}|BackEndAPI\\BackEndAPI\\BackEndAPI.csproj|c:\\users\\admin\\downloads\\project_english_net\\project_english_net\\backendapi\\backendapi\\controllers\\dictionarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC73ED09-5091-661E-3D02-1480849A9119}|BackEndAPI\\BackEndAPI\\BackEndAPI.csproj|solutionrelative:backendapi\\backendapi\\controllers\\dictionarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC73ED09-5091-661E-3D02-1480849A9119}|BackEndAPI\\BackEndAPI\\BackEndAPI.csproj|c:\\users\\admin\\downloads\\project_english_net\\project_english_net\\backendapi\\backendapi\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC73ED09-5091-661E-3D02-1480849A9119}|BackEndAPI\\BackEndAPI\\BackEndAPI.csproj|solutionrelative:backendapi\\backendapi\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Dictionary\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Dictionary\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Dictionary\\Index.cshtml.cs",
+              "RelativeToolTip": "FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Dictionary\\Index.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T14:38:38.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Dictionary\\Index.cshtml",
+              "RelativeDocumentMoniker": "FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Dictionary\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Dictionary\\Index.cshtml*",
+              "RelativeToolTip": "FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Dictionary\\Index.cshtml*",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAABkAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-06T14:23:45.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Login\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Login\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Login\\Index.cshtml.cs",
+              "RelativeToolTip": "FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Login\\Index.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T14:18:16.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Login\\Index.cshtml",
+              "RelativeDocumentMoniker": "FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Login\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Login\\Index.cshtml",
+              "RelativeToolTip": "FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Login\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-06T14:05:32.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\Services\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "BackEndAPI\\BackEndAPI\\Services\\AuthRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\Services\\AuthRepository.cs",
+              "RelativeToolTip": "BackEndAPI\\BackEndAPI\\Services\\AuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T14:00:21.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DictionaryService.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\Services\\DictionaryService.cs",
+              "RelativeDocumentMoniker": "BackEndAPI\\BackEndAPI\\Services\\DictionaryService.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\Services\\DictionaryService.cs",
+              "RelativeToolTip": "BackEndAPI\\BackEndAPI\\Services\\DictionaryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T13:35:24.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "BackEndAPI\\BackEndAPI\\Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\Services\\EmailService.cs*",
+              "RelativeToolTip": "BackEndAPI\\BackEndAPI\\Services\\EmailService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T13:35:10.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "BackEndAPI\\BackEndAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "BackEndAPI\\BackEndAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAiwCEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-06T13:07:21.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\FontendRazorPage\\FontendRazorPage\\Core\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "FontendRazorPage\\FontendRazorPage\\Core\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\FontendRazorPage\\FontendRazorPage\\Core\\Services\\AuthService.cs*",
+              "RelativeToolTip": "FontendRazorPage\\FontendRazorPage\\Core\\Services\\AuthService.cs*",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwDAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T12:59:56.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Register\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Register\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Register\\Index.cshtml.cs",
+              "RelativeToolTip": "FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Register\\Index.cshtml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T12:59:27.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\FontendRazorPage\\FontendRazorPage\\appsettings.json",
+              "RelativeDocumentMoniker": "FontendRazorPage\\FontendRazorPage\\appsettings.json",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\FontendRazorPage\\FontendRazorPage\\appsettings.json",
+              "RelativeToolTip": "FontendRazorPage\\FontendRazorPage\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-06T12:57:22.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Register\\Index.cshtml",
+              "RelativeDocumentMoniker": "FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Register\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Register\\Index.cshtml",
+              "RelativeToolTip": "FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Register\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-06T12:57:40.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "BackEndAPI\\BackEndAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "BackEndAPI\\BackEndAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T12:58:36.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthViewModels.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\FontendRazorPage\\FontendRazorPage\\Models\\AuthViewModels.cs",
+              "RelativeDocumentMoniker": "FontendRazorPage\\FontendRazorPage\\Models\\AuthViewModels.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\FontendRazorPage\\FontendRazorPage\\Models\\AuthViewModels.cs",
+              "RelativeToolTip": "FontendRazorPage\\FontendRazorPage\\Models\\AuthViewModels.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T12:57:29.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\FontendRazorPage\\FontendRazorPage\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FontendRazorPage\\FontendRazorPage\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\FontendRazorPage\\FontendRazorPage\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FontendRazorPage\\FontendRazorPage\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-06T12:59:09.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "BackEndAPI\\BackEndAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\appsettings.json",
+              "RelativeToolTip": "BackEndAPI\\BackEndAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-06T12:55:56.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DictionaryController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\Controllers\\DictionaryController.cs",
+              "RelativeDocumentMoniker": "BackEndAPI\\BackEndAPI\\Controllers\\DictionaryController.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\Controllers\\DictionaryController.cs",
+              "RelativeToolTip": "BackEndAPI\\BackEndAPI\\Controllers\\DictionaryController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T12:58:58.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AuthDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\DTOs\\AuthDTOs.cs",
+              "RelativeDocumentMoniker": "BackEndAPI\\BackEndAPI\\DTOs\\AuthDTOs.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\PROJECT_ENGLISH_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\DTOs\\AuthDTOs.cs",
+              "RelativeToolTip": "BackEndAPI\\BackEndAPI\\DTOs\\AuthDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T12:40:51.986Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

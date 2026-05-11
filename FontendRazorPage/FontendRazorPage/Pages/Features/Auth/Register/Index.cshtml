@@ -1,0 +1,65 @@
+﻿@page
+@model FontendRazorPage.Pages.Features.Auth.Register.IndexModel
+
+<div class="register-container card shadow-sm p-4 mx-auto" style="max-width: 500px; margin-top: 50px;">
+    <div class="text-center mb-4">
+        <h2 class="text-primary">Đăng ký tài khoản</h2>
+        <p class="text-muted">Xác thực OTP qua Gmail để bảo mật</p>
+    </div>
+
+    @if (Model.Step == 1)
+    {
+        <!-- BƯỚC 1: NHẬP THÔNG TIN -->
+        <form asp-page-handler="SendOtp" method="post">
+            <div class="mb-3">
+                <label class="form-label">Họ và Tên</label>
+                <input asp-for="Input.FullName" class="form-control" required />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Địa chỉ Email</label>
+                <input asp-for="Input.Email" type="email" class="form-control" required />
+            </div>
+            <div class="row mb-3">
+                <div class="col">
+                    <label class="form-label">Mật khẩu</label>
+                    <input asp-for="Input.Password" type="password" class="form-control" required />
+                </div>
+                <div class="col">
+                    <label class="form-label">Xác nhận</label>
+                    <input asp-for="Input.ConfirmPassword" type="password" class="form-control" required />
+                </div>
+            </div>
+            <button type="submit" class="btn btn-warning w-100">Nhận mã OTP qua Email</button>
+        </form>
+    }
+    else if (Model.Step == 2)
+    {
+        <!-- BƯỚC 2: NHẬP OTP -->
+        <form asp-page-handler="Register" method="post">
+            <!-- Giữ lại các giá trị cũ để gửi kèm mã OTP -->
+            <input type="hidden" asp-for="Input.FullName" />
+            <input type="hidden" asp-for="Input.Email" />
+            <input type="hidden" asp-for="Input.Password" />
+            <input type="hidden" asp-for="Input.ConfirmPassword" />
+
+            <div class="alert alert-info small">
+                Mã OTP đã được gửi đến: <b>@Model.Input.Email</b>
+            </div>
+            
+            <div class="mb-3">
+                <label class="form-label fw-bold text-danger">Nhập mã OTP (6 số)</label>
+                <input asp-for="OtpInput" class="form-control form-control-lg text-center" maxlength="6" placeholder="000000" required />
+            </div>
+            
+            <button type="submit" class="btn btn-success w-100 py-2">Xác nhận & Đăng ký</button>
+            <button type="button" onclick="window.location.reload()" class="btn btn-link w-100 mt-2">Quay lại</button>
+        </form>
+    }
+
+    @if (Model.Message != null)
+    {
+        <div class="alert mt-3 @(Model.Message.Contains("thành công") ? "alert-success" : "alert-danger")">
+            @Model.Message
+        </div>
+    }
+</div>

@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MY STUDY\\Cong_Nghe_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE20B87C-808C-4DB8-8444-DF32C4CCD024}|BackEndAPI\\BackEndAPI.csproj|d:\\my study\\cong_nghe_net\\project_english_net\\backendapi\\backendapi\\services\\dictionaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE20B87C-808C-4DB8-8444-DF32C4CCD024}|BackEndAPI\\BackEndAPI.csproj|solutionrelative:backendapi\\services\\dictionaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE20B87C-808C-4DB8-8444-DF32C4CCD024}|BackEndAPI\\BackEndAPI.csproj|d:\\my study\\cong_nghe_net\\project_english_net\\backendapi\\backendapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE20B87C-808C-4DB8-8444-DF32C4CCD024}|BackEndAPI\\BackEndAPI.csproj|solutionrelative:backendapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE20B87C-808C-4DB8-8444-DF32C4CCD024}|BackEndAPI\\BackEndAPI.csproj|d:\\my study\\cong_nghe_net\\project_english_net\\backendapi\\backendapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE20B87C-808C-4DB8-8444-DF32C4CCD024}|BackEndAPI\\BackEndAPI.csproj|solutionrelative:backendapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE20B87C-808C-4DB8-8444-DF32C4CCD024}|BackEndAPI\\BackEndAPI.csproj|d:\\my study\\cong_nghe_net\\project_english_net\\backendapi\\backendapi\\backendapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BE20B87C-808C-4DB8-8444-DF32C4CCD024}|BackEndAPI\\BackEndAPI.csproj|solutionrelative:backendapi\\backendapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DictionaryService.cs",
+              "DocumentMoniker": "D:\\MY STUDY\\Cong_Nghe_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\Services\\DictionaryService.cs",
+              "RelativeDocumentMoniker": "BackEndAPI\\Services\\DictionaryService.cs",
+              "ToolTip": "D:\\MY STUDY\\Cong_Nghe_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\Services\\DictionaryService.cs",
+              "RelativeToolTip": "BackEndAPI\\Services\\DictionaryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T11:40:53.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MY STUDY\\Cong_Nghe_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\Program.cs",
+              "RelativeDocumentMoniker": "BackEndAPI\\Program.cs",
+              "ToolTip": "D:\\MY STUDY\\Cong_Nghe_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\Program.cs",
+              "RelativeToolTip": "BackEndAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T11:39:29.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\MY STUDY\\Cong_Nghe_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "BackEndAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\MY STUDY\\Cong_Nghe_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "BackEndAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T11:39:21.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BackEndAPI",
+              "DocumentMoniker": "D:\\MY STUDY\\Cong_Nghe_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\BackEndAPI.csproj",
+              "RelativeDocumentMoniker": "BackEndAPI\\BackEndAPI.csproj",
+              "ToolTip": "D:\\MY STUDY\\Cong_Nghe_NET\\PROJECT_ENGLISH_NET\\BackEndAPI\\BackEndAPI\\BackEndAPI.csproj",
+              "RelativeToolTip": "BackEndAPI\\BackEndAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-06T11:39:12.209Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

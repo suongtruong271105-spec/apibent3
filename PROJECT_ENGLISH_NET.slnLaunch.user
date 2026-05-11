@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "BackEndAPI\\BackEndAPI\\BackEndAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

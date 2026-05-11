@@ -1,0 +1,230 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MY STUDY\\NETC#\\ProjectEnglish\\ProjectEnglish\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|d:\\my study\\netc#\\fontendrazorpage\\fontendrazorpage\\pages\\features\\auth\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\pages\\features\\auth\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|d:\\my study\\netc#\\fontendrazorpage\\fontendrazorpage\\fontendrazorpage.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\fontendrazorpage.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|d:\\my study\\netc#\\fontendrazorpage\\fontendrazorpage\\core\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\core\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|d:\\my study\\netc#\\fontendrazorpage\\fontendrazorpage\\models\\authviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\models\\authviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|d:\\my study\\netc#\\fontendrazorpage\\fontendrazorpage\\pages\\features\\auth\\register\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\pages\\features\\auth\\register\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|d:\\my study\\netc#\\fontendrazorpage\\fontendrazorpage\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|d:\\my study\\netc#\\fontendrazorpage\\fontendrazorpage\\pages\\features\\auth\\register\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\pages\\features\\auth\\register\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|d:\\my study\\netc#\\fontendrazorpage\\fontendrazorpage\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|d:\\my study\\netc#\\fontendrazorpage\\fontendrazorpage\\pages\\features\\dictionary\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\pages\\features\\dictionary\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|d:\\my study\\netc#\\fontendrazorpage\\fontendrazorpage\\core\\services\\dictionaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\core\\services\\dictionaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|d:\\my study\\netc#\\fontendrazorpage\\fontendrazorpage\\pages\\features\\dictionary\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\pages\\features\\dictionary\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|d:\\my study\\netc#\\fontendrazorpage\\fontendrazorpage\\models\\dictionaryviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28EE9C65-FFDA-4FFF-8F36-02A751162741}|FontendRazorPage\\FontendRazorPage.csproj|solutionrelative:fontendrazorpage\\models\\dictionaryviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\MY STUDY\\NETC#\\ProjectEnglish\\ProjectEnglish\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "..\\ProjectEnglish\\ProjectEnglish\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\MY STUDY\\NETC#\\ProjectEnglish\\ProjectEnglish\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "..\\ProjectEnglish\\ProjectEnglish\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T11:10:13.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FontendRazorPage.csproj",
+              "DocumentMoniker": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj",
+              "RelativeDocumentMoniker": "FontendRazorPage\\FontendRazorPage.csproj",
+              "ToolTip": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\FontendRazorPage.csproj",
+              "RelativeToolTip": "FontendRazorPage\\FontendRazorPage.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-06T09:49:01.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Login\\Index.cshtml",
+              "RelativeDocumentMoniker": "FontendRazorPage\\Pages\\Features\\Auth\\Login\\Index.cshtml",
+              "ToolTip": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Login\\Index.cshtml",
+              "RelativeToolTip": "FontendRazorPage\\Pages\\Features\\Auth\\Login\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-06T08:43:58.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Register\\Index.cshtml",
+              "RelativeDocumentMoniker": "FontendRazorPage\\Pages\\Features\\Auth\\Register\\Index.cshtml",
+              "ToolTip": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Register\\Index.cshtml",
+              "RelativeToolTip": "FontendRazorPage\\Pages\\Features\\Auth\\Register\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T13:49:19.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Dictionary\\Index.cshtml",
+              "RelativeDocumentMoniker": "FontendRazorPage\\Pages\\Features\\Dictionary\\Index.cshtml",
+              "ToolTip": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Dictionary\\Index.cshtml",
+              "RelativeToolTip": "FontendRazorPage\\Pages\\Features\\Dictionary\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T12:31:10.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Dictionary\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "FontendRazorPage\\Pages\\Features\\Dictionary\\Index.cshtml.cs",
+              "ToolTip": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Dictionary\\Index.cshtml.cs",
+              "RelativeToolTip": "FontendRazorPage\\Pages\\Features\\Dictionary\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:31:22.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FontendRazorPage\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FontendRazorPage\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T14:23:56.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Core\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "FontendRazorPage\\Core\\Services\\AuthService.cs",
+              "ToolTip": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Core\\Services\\AuthService.cs",
+              "RelativeToolTip": "FontendRazorPage\\Core\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCgAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T09:23:51.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Program.cs",
+              "RelativeDocumentMoniker": "FontendRazorPage\\Program.cs",
+              "ToolTip": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Program.cs",
+              "RelativeToolTip": "FontendRazorPage\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T09:27:09.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthViewModels.cs",
+              "DocumentMoniker": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Models\\AuthViewModels.cs",
+              "RelativeDocumentMoniker": "FontendRazorPage\\Models\\AuthViewModels.cs",
+              "ToolTip": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Models\\AuthViewModels.cs",
+              "RelativeToolTip": "FontendRazorPage\\Models\\AuthViewModels.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T09:23:08.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DictionaryService.cs",
+              "DocumentMoniker": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Core\\Services\\DictionaryService.cs",
+              "RelativeDocumentMoniker": "FontendRazorPage\\Core\\Services\\DictionaryService.cs",
+              "ToolTip": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Core\\Services\\DictionaryService.cs",
+              "RelativeToolTip": "FontendRazorPage\\Core\\Services\\DictionaryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:29:07.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Register\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "FontendRazorPage\\Pages\\Features\\Auth\\Register\\Index.cshtml.cs",
+              "ToolTip": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Pages\\Features\\Auth\\Register\\Index.cshtml.cs",
+              "RelativeToolTip": "FontendRazorPage\\Pages\\Features\\Auth\\Register\\Index.cshtml.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAA/wDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T13:49:35.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DictionaryViewModels.cs",
+              "DocumentMoniker": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Models\\DictionaryViewModels.cs",
+              "RelativeDocumentMoniker": "FontendRazorPage\\Models\\DictionaryViewModels.cs",
+              "ToolTip": "D:\\MY STUDY\\NETC#\\FontendRazorPage\\FontendRazorPage\\Models\\DictionaryViewModels.cs",
+              "RelativeToolTip": "FontendRazorPage\\Models\\DictionaryViewModels.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAUwAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:28:32.43Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

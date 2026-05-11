@@ -1,0 +1,73 @@
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.csproj.AssemblyReference.cache
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.AssemblyInfoInputs.cache
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.AssemblyInfo.cs
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.csproj.CoreCompileInputs.cache
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\appsettings.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\BackEndAPI.staticwebassets.endpoints.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\BackEndAPI.exe
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\BackEndAPI.deps.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\BackEndAPI.runtimeconfig.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\BackEndAPI.dll
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\BackEndAPI.pdb
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\GTranslate.dll
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\scopedcss\bundle\BackEndAPI.styles.css
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.csproj.Up2Date
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.dll
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\refint\BackEndAPI.dll
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.pdb
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.genruntimeconfig.cache
+D:\MY STUDY\Cong_Nghe_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\ref\BackEndAPI.dll
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\appsettings.json
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\BackEndAPI.staticwebassets.endpoints.json
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\BackEndAPI.exe
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\BackEndAPI.deps.json
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\BackEndAPI.runtimeconfig.json
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\BackEndAPI.dll
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\BackEndAPI.pdb
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\GTranslate.dll
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.csproj.AssemblyReference.cache
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.AssemblyInfoInputs.cache
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.AssemblyInfo.cs
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\scopedcss\bundle\BackEndAPI.styles.css
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\staticwebassets\msbuild.BackEndAPI.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\staticwebassets\msbuild.BackEndAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\staticwebassets\msbuild.build.BackEndAPI.props
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BackEndAPI.props
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BackEndAPI.props
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.csproj.Up2Date
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.dll
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\refint\BackEndAPI.dll
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.pdb
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\BackEndAPI.genruntimeconfig.cache
+C:\Users\admin\Downloads\PROJECT_ENGLISH_NET\PROJECT_ENGLISH_NET\BackEndAPI\BackEndAPI\obj\Debug\net8.0\ref\BackEndAPI.dll

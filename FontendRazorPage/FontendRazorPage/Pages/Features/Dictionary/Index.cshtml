@@ -1,0 +1,93 @@
+﻿@page
+@model FontendRazorPage.Pages.Features.Dictionary.IndexModel
+@{
+    ViewData["Title"] = "Tra từ điển";
+}
+
+<div class="container">
+    <h2>ProjectEnglish - Học tập thông minh</h2>
+
+    <!-- Thanh tìm kiếm -->
+    <form method="get" id="searchForm" class="input-group mb-3">
+        <input type="text" id="wordInput" name="word" class="form-control" placeholder="Nhập từ cần tra..." value="@Model.SearchWord">
+        <button class="btn btn-secondary" type="button" onclick="startVoiceSearch()">🎤 Nói</button>
+        <button class="btn btn-primary" type="submit">Tra từ</button>
+    </form>
+
+    @if (Model.DictionaryData != null)
+    {
+        @foreach (var item in Model.DictionaryData)
+        {
+            <div class="card mb-4">
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-8">
+                            <h3>@item.Word (@item.VietnameseWord)</h3>
+                            <p class="text-muted">@item.Phonetic</p>
+
+                            <!-- Nút nghe phát âm từ Dictionary API -->
+                            @if (item.Phonetics.Any(p => !string.IsNullOrEmpty(p.Audio)))
+                            {
+                                <button class="btn btn-sm btn-outline-success" onclick="new Audio('@item.Phonetics.First(p => !string.IsNullOrEmpty(p.Audio)).Audio').play()">🔊 Nghe phát âm</button>
+                            }
+                        </div>
+                        <div class="col-md-4 text-end">
+                            @if (!string.IsNullOrEmpty(item.ImageUrl))
+                            {
+                                <img src="@item.ImageUrl" class="img-fluid rounded" style="max-height: 150px;" alt="Minh họa">
+                            }
+                        </div>
+                    </div>
+
+                    <hr>
+
+                    @foreach (var meaning in item.Meanings)
+                    {
+                        <h5>@meaning.PartOfSpeech (@meaning.TranslatedMeaning)</h5>
+                        <ul>
+                            @foreach (var def in meaning.Definitions)
+                            {
+                                <li>
+                                    <strong>@def.Definition</strong> <br>
+                                    <em class="text-secondary">@def.TranslatedDefinition</em>
+                                    @if (!string.IsNullOrEmpty(def.Example))
+                                    {
+                                        <p>
+                                            Ví dụ: @def.Example
+                                            <button class="btn btn-link btn-sm" onclick="speakText('@def.Example')">📢 Đọc ví dụ</button>
+                                        </p>
+                                    }
+                                </li>
+                            }
+                        </ul>
+                    }
+                </div>
+            </div>
+        }
+    }
+</div>
+
+@section Scripts {
+    <script>
+        // 1. Dịch vụ TTS: Đọc câu ví dụ
+        function speakText(text) {
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'en-US';
+            window.speechSynthesis.speak(utterance);
+        }
+
+        // 2. Dịch vụ STT: Nhận diện giọng nói để tìm kiếm
+        function startVoiceSearch() {
+            const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+            if (!SpeechRecognition) { alert("Trình duyệt không hỗ trợ!"); return; }
+
+            const recognition = new SpeechRecognition();
+            recognition.lang = 'en-US';
+            recognition.onresult = function(event) {
+                document.getElementById('wordInput').value = event.results[0][0].transcript;
+                document.getElementById('searchForm').submit();
+            };
+            recognition.start();
+        }
+    </script>
+}

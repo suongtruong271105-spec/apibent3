@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FontendRazorPage", "FontendRazorPage\FontendRazorPage.csproj", "{28EE9C65-FFDA-4FFF-8F36-02A751162741}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{28EE9C65-FFDA-4FFF-8F36-02A751162741}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28EE9C65-FFDA-4FFF-8F36-02A751162741}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28EE9C65-FFDA-4FFF-8F36-02A751162741}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28EE9C65-FFDA-4FFF-8F36-02A751162741}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BD3D1E68-8F9B-4F28-A1CB-3A0BC7E81327}
+	EndGlobalSection
+EndGlobal
